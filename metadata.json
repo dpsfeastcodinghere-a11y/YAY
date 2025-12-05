@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Club Greeter",
+  "description": "A smart kiosk application that uses Gemini Live API to visually detect visitors and welcome them with a specific phrase.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
